@@ -24,4 +24,6 @@ The wiki for the CMS Analysis of Higgs boson production associated with a pair o
 # References
 
 ## 1. CMS Run I analyses : 
-1. Higss to gamma gamma : [AN-2013/253](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2013_253_v8.pdf)
+1. Higgs to gamma gamma Run I : [CMS Analysis Note 2013/253](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2013_253_v8.pdf)
+2. ttH with Higgs to diphoton Run I : [CMS Analysis Note 2012/480](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2012_480_v8.pdf)
+3. ttH combination of channels Run I : [CMS Physics Analysis Summary HIG-13-029](http://cms.cern.ch/iCMS/analysisadmin/paperversions?analysis=HIG-13-029)
