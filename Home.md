@@ -6,10 +6,10 @@ The wiki for the CMS Analysis of Higgs boson production associated with a pair o
 # Resources :
 
 ## 1. Github repository :
-   [github.com/CMSttHggAnalysis/flashgg_ttHgg](github.com/CMSttHggAnalysis/flashgg_ttHgg)
+   [github.com/CMSttHggAnalysis/flashgg_ttHgg](https://github.com/CMSttHggAnalysis/flashgg_ttHgg)
 
 ## 2. Code editing on Cloud9 :
-   [ide.c9.io/saghosh/tthgg_codes](ide.c9.io/saghosh/tthgg_codes)
+   [ide.c9.io/saghosh/tthgg_codes](https://ide.c9.io/saghosh/tthgg_codes)
 
 # To Do :
 
